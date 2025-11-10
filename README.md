@@ -27,4 +27,3 @@ ScreenShare is a SQL-based project inspired by Letterboxd. It allows users to lo
 ✅ Triggers and Stored Procedures  
 ✅ Real-World Data Analytics  
 
-👨‍💻 Created by Priyanshu Naiya
